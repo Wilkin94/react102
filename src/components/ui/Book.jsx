@@ -1,4 +1,3 @@
-import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import React, { useState, useEffect, useRef } from "react";
 import { Link } from "react-router-dom";
 import Rating from "./Rating";
@@ -34,7 +33,7 @@ const Book = ({ book }) => {
         <>
           <Link to={`/books/${book.id}`}>
             <figure className="book__img--wrapper">
-              <img src={img.src} className="book__img" />
+              <img src={img.src} className="book__img" alt="" />
             </figure>
           </Link>
           <div className="book__title">
